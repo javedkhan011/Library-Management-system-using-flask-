@@ -1,0 +1,1 @@
+<h2>My Issued Books</h2>{% for b in issued %}<p>{{b['title']}} issued on {{b['issue_date']}} return by {{b['return_date']}}</p>{% endfor %}<a href='/student'>Back</a>
